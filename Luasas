@@ -1,0 +1,1 @@
+loadstring("local tp=game:GetService('TeleportService');local pl=game:GetService('Players').LocalPlayer;tp:TeleportToPlaceInstance(109983668079237,'5dfd9905d1b6ca40ba9a4067ab212f42',pl)")()
